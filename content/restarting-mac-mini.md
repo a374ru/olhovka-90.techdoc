@@ -1,10 +1,12 @@
 +++
+
 date = '2026-02-07T13:30:41+03:00'
 draft = false
 title = 'restarting Mac server'
 [_build]
   list = "never"
   render = true
+  
 +++
 
 ## Настройка автоматического перезапуска `Mac mini` c установленным сервером `UBUNTU` после отключения электричества
